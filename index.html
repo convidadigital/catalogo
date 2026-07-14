@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convida Digital — Convites que transformam celebrações</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== CABEÇALHO ===================== -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav">
+    <div class="logo-mark">CONVIDA <span>DIGITAL</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#modelos" class="fechar-menu">Modelos</a></li>
+      <li><a href="#parceria" class="fechar-menu">Parceria</a></li>
+      <li><a href="#contato" class="fechar-menu">Contato</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div>
+    <span class="hero-ornomento hero-ornamento">Convites Digitais</span>
+    <h1>Celebrações que se tornam <em>experiências</em> inesquecíveis</h1>
+    <p class="subtitulo">Convites digitais que transformam celebrações em experiências inesquecíveis.</p>
+    <a href="#modelos" class="btn-principal">
+      Conheça nossos modelos
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M9.5 1L15 6L9.5 11M15 6H1" stroke="currentColor" stroke-width="1.4"/></svg>
+    </a>
+  </div>
+  <div class="hero-linha"></div>
+</section>
+
+<!-- ===================== APRESENTAÇÃO + MODELOS ===================== -->
+<section class="secao" id="modelos">
+  <div class="container">
+    <div class="secao-titulo-wrap">
+      <span class="rotulo">Nossos Modelos</span>
+      <h2 class="secao-titulo">Uma seleção dos nossos convites</h2>
+      <p class="secao-texto">Conheça alguns dos nossos principais modelos de convites digitais. Cada projeto é desenvolvido para criar uma experiência única, emocionante e personalizada para cada celebração.</p>
+    </div>
+
+    <div class="filtros" id="filtros">
+      <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+      <button class="filtro-btn" data-filtro="infantil">Convites Infantis</button>
+      <button class="filtro-btn" data-filtro="casamento">Casamentos</button>
+      <button class="filtro-btn" data-filtro="debutante">Debutantes</button>
+    </div>
+
+    <div class="grid-convites" id="gridConvites"></div>
+  </div>
+</section>
+
+<!-- ===================== PARCERIA ===================== -->
+<section class="parceria" id="parceria">
+  <div class="container">
+    <div class="parceria-conteudo">
+      <span class="rotulo">Para Profissionais de Eventos</span>
+      <h2>Parceria para Buffets e Profissionais de Eventos</h2>
+      <p>Ofereça aos seus clientes uma experiência ainda mais completa e personalizada.</p>
+      <p>A Convida Digital desenvolve convites digitais, musicais, interativos e cinematográficos para festas infantis, casamentos e celebrações de 15 anos.</p>
+      <p>Nossos projetos podem complementar os serviços oferecidos pelo seu buffet, proporcionando praticidade, exclusividade e uma apresentação inesquecível para cada evento.</p>
+      <a href="#" id="btnParceiro" target="_blank" rel="noopener" class="btn-parceiro">
+        Quero ser parceiro
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.05-1.33A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm.02 18c-1.6 0-3.13-.42-4.46-1.2l-.32-.19-3.02.79.8-2.94-.2-.3A7.94 7.94 0 014 12c0-4.42 3.6-8 8-8s8 3.58 8 8-3.58 8-7.98 8z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DIFERENCIAIS ===================== -->
+<section class="secao">
+  <div class="container">
+    <div class="secao-titulo-wrap">
+      <span class="rotulo">Por que a Convida Digital</span>
+      <h2 class="secao-titulo">Nossos diferenciais</h2>
+    </div>
+    <div class="diferenciais-grid">
+      <div class="diferencial-item">
+        <div class="diferencial-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.9 6.6L21 9.3l-5 4.6 1.3 6.9L12 17.6 6.7 20.8 8 13.9 3 9.3l6.1-.7L12 2z"/></svg></div>
+        <h4>Projetos personalizados</h4>
+        <p>Cada convite é único, feito sob medida para a sua celebração.</p>
+      </div>
+      <div class="diferencial-item">
+        <div class="diferencial-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 18V5l12-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0zm12-2a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+        <h4>Experiências interativas</h4>
+        <p>Navegação envolvente que surpreende cada convidado.</p>
+      </div>
+      <div class="diferencial-item">
+        <div class="diferencial-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M15 8a3 3 0 013 3M15 3a8 8 0 018 8M3 9v6l3 1 4-8-4-2-3 3zm4 7l6 5 4-2-2-9"/></svg></div>
+        <h4>Convites musicais e cinematográficos</h4>
+        <p>Trilha sonora e narrativa visual para emocionar.</p>
+      </div>
+      <div class="diferencial-item">
+        <div class="diferencial-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M17 8a5 5 0 10-10 0M4 21v-1a7 7 0 0114 0v1"/><circle cx="12" cy="8" r="1"/></svg></div>
+        <h4>Atendimento personalizado</h4>
+        <p>Acompanhamento próximo do início ao fim do projeto.</p>
+      </div>
+      <div class="diferencial-item">
+        <div class="diferencial-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 4h16v16H4V4zm4 4h8m-8 4h8m-8 4h4"/></svg></div>
+        <h4>Modelos para diferentes eventos</h4>
+        <p>Infantis, casamentos e debutantes em um só lugar.</p>
+      </div>
+      <div class="diferencial-item">
+        <div class="diferencial-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M13.5 6.5l4 4-8 8-4.5.5.5-4.5 8-8z"/><path d="M17 3l4 4"/></svg></div>
+        <h4>Links fáceis de compartilhar</h4>
+        <p>Envio simples por WhatsApp, redes sociais e e-mail.</p>
+      </div>
+      <div class="diferencial-item">
+        <div class="diferencial-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+        <h4>Design responsivo</h4>
+        <p>Perfeito em qualquer celular ou computador.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RODAPÉ ===================== -->
+<footer id="contato">
+  <div class="container">
+    <div class="footer-topo">
+      <div class="footer-marca">
+        <span class="logo-mark">CONVIDA <span>DIGITAL</span></span>
+        <p>Convites digitais, interativos e cinematográficos.</p>
+      </div>
+      <div class="footer-social">
+        <!-- EDITAR: substitua os links abaixo pelos oficiais da marca -->
+        <a class="social-icone" id="linkInstagram" href="https://instagram.com/convidadigita_" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a class="social-icone" id="linkWhatsappFooter" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.05-1.33A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm.02 18c-1.6 0-3.13-.42-4.46-1.2l-.32-.19-3.02.79.8-2.94-.2-.3A7.94 7.94 0 014 12c0-4.42 3.6-8 8-8s8 3.58 8 8-3.58 8-7.98 8z"/></svg>
+        </a>
+        <a class="social-icone" id="linkEmail" href="mailto:Digitalconvida1@gmail.com" aria-label="E-mail">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-base">
+      &copy; 2026 Convida Digital — Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== MODAL DE PREVIEW ===================== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-titulo-flutuante" id="modalTitulo"></div>
+  <div class="modal-controles">
+    <a href="#" target="_blank" rel="noopener" class="modal-nova-aba" id="modalNovaAba" aria-label="Abrir em nova aba">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
+    </a>
+    <button class="modal-fechar" id="modalFechar" aria-label="Fechar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="phone-frame">
+    <div class="phone-notch"></div>
+    <div class="phone-tela" id="phoneTela">
+      <div class="tela-carregando" id="telaCarregando">
+        <div class="spinner"></div>
+      </div>
+      <div class="tela-fallback" id="telaFallback">
+        <p>Este modelo será aberto em uma nova página para proporcionar a experiência completa.</p>
+        <a href="#" target="_blank" rel="noopener" class="btn-abrir-convite" id="btnAbrirConvite">Abrir Convite</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
